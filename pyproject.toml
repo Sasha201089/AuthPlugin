@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "endstone-auth-plugin"
+version = "0.1.1"
+description = "plugin for user login and registration"
+dependencies = [
+    "orjson",
+]
+
+
+[project.entry-points."endstone"]
+auth-plugin = "endstone_auth_plugin:AuthPlugin"
