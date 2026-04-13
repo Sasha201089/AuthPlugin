@@ -23,7 +23,7 @@ class AuthPlugin(Plugin):
         data = json.loads(response)
 
         password = data[0]
-        base_data = {"password" : password, "inventory" : {"glock18" : "active"}, "money" : 0}
+        base_data = {"password" : password}
         write_and_register_player_data(player.name, self.path, base_data)
         player.send_message("§aВы успешно зарегестрировались!")
 
